@@ -14,7 +14,7 @@ class HomeScreen extends StatelessWidget {
         title: Text("Weather", style: TextStyle(color: Colors.white)),
         centerTitle: true,
         backgroundColor: Colors.deepOrange,
-        actions: [Icon(Icons.search)],
+        actions: [Icon(Icons.search_rounded)],
       ),
 
       body: Consumer<Weatherprovider>(
