@@ -11,7 +11,7 @@ class HomeScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: Text("Weather App", style: TextStyle(color: Colors.white)),
+        title: Text("Weather", style: TextStyle(color: Colors.white)),
         centerTitle: true,
         backgroundColor: Colors.deepOrange,
         actions: [Icon(Icons.search)],
