@@ -34,7 +34,7 @@ class HomeScreen extends StatelessWidget {
               return Column(
                 children: [
                   Card(
-                    elevation: 25,
+                    elevation: 20,
                     shape: RoundedRectangleBorder(
                       borderRadius: BorderRadius.circular(20),
                     ),
